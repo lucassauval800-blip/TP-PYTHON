@@ -1,5 +1,5 @@
-Celsius1 = float(input("Quelle est la temperature 1 : "))
-Celsius2 = float(input("Quelle est la temperature 2 : "))
-Celsius3 = float(input("Quelle est la temperature 3 : "))
-Moyenne = (Celsius1 + Celsius2 + Celsius3)/3
-print(f"La moyenne des trois temperatures est de : {Moyenne:.1f} °C")
+duree = int(input("Entrée une durée en seconde : "))
+heure = duree // 3600
+minute = (duree % 3600) // 60
+seconde = duree % 60
+print (f"Cela donne {heure}h {minute}min {seconde}s")
